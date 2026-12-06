@@ -1,6 +1,6 @@
 ---
 title: GenAI Chatbot
-sdk: docker
+sdk: streamlit cloud
 app_port: 7860
 ---
 # Assignment 39: GenAI App Deployment
